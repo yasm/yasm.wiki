@@ -2,10 +2,10 @@
 
 The developers currently working on Yasm (with committer access) are:
 
- * [[PeterJohnson]]
- * [[MichaelUrman]]
- * [[BrianGladman]]
- * [[PaulBarker]]
+ * [[Peter Johnson|PeterJohnson]]
+ * [[Michael Urman|MichaelUrman]]
+ * [[Brian Gladman|BrianGladman]]
+ * [[Paul Barker|PaulBarker]]
 
 ## Contributors
 
