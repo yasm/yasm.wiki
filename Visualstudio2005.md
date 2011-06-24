@@ -10,7 +10,7 @@ If needed the 64-bit Yasm binary should be placed in the 64-bit tools binary dir
 
     Program Files\Microsoft Visual Studio 8\VC\bin
 
-To use the custom tools facility in Visual Studio 2005, you need to place a copy of the [yasm.rules](http://github.com/yasm/yasm/blob/Mkfiles/vc9/yasm.rules) file in the Visual Studio 2005 VC project defaults directory, which is typically located at:
+To use the custom tools facility in Visual Studio 2005, you need to place a copy of the [yasm.rules](http://github.com/yasm/yasm/blob/master/Mkfiles/vc9/yasm.rules) file in the Visual Studio 2005 VC project defaults directory, which is typically located at:
 
     Program Files (x86)\Microsoft Visual Studio 8\VC\VCProjectDefaults
 
