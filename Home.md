@@ -15,5 +15,5 @@ Some pages you might find interesting here on the wiki:
   * [[RDOFF2 object files|RdfObject]]
   * [[ELF32 and ELF64 object files|ElfObject]]
   * [[32 and 64-bit Mach-O object files|MachObject]]
-* Debug formats: [[STABS|StabsDebug]], [[DWARF2|Dwarf2Debug]], and [[CodeView|CodeViewDebug]]
+* Debug formats: [[STABS|StabsDebug]], [[DWARF2|DwarfDebug]], and [[CodeView|CodeViewDebug]]
 * Yasm internals: [[Libyasm]], [[LoadableModules]], and [[ProgrammerReferences]]
