@@ -15,17 +15,18 @@ Other reasons you might like to use Yasm:
 **Q2:** Is *YASM* an abbreviation? For instance *NASM* is an abbreviation for *netwide assembler*.
 
 **A2:** This is a very important question. Without the correct answer, entire cities of people may not be able to sleep at night. To avert this disaster, here are some potential expansions that *yasm* might abbreviate:
-  * **Y**es, it's an assembler
-  * **Y**our favorite assembler
-  * **Y**et another assembler
-  * Wh**y** an assembler?
+
+- **Y**es, it's an assembler
+- **Y**our favorite assembler
+- **Y**et another assembler
+- Wh**y** an assembler?
 However none of these are a clear winner. Maybe it's just *Yasm*, the modular assembler.
 
 ----
 
 **Q3:** Has YASM use been evident in the community as yet? Can you show any projects that have used *YASM*?
 
-**A3:** Its primary mention in the community is in the [Linux Assembly HOWTO](http://www.tldp.org/HOWTO/Assembly-HOWTO/) (section 3.5.1).   Major interested groups are those who want [[NASM syntax|NasmSyntax]] combined with [[AMD64]] support.  This includes [XviD]http://www.xvid.org/) and [x264](http://www.videolan.org/developers/x264.html) amongst others.
+**A3:** Its primary mention in the community is in the [Linux Assembly HOWTO](http://www.tldp.org/HOWTO/Assembly-HOWTO/) (section 3.5.1).   Major interested groups are those who want [[NASM syntax|NasmSyntax]] combined with [[AMD64]] support.  This includes [XviD](http://www.xvid.org/) and [x264](http://www.videolan.org/developers/x264.html) amongst others.
 
 ----
 
@@ -84,13 +85,14 @@ By writing Yasm in C, we can more easily support cross-assembling any supported 
 
 **Q12:** Which debugging format is better? stabs or dwarf2?
 
-**A12:* [[dwarf2|Dwarf2Debug]] by far.  Almost all modern Unixy systems use dwarf2 instead of STABS due to significantly better C++ support in DWARF2.  Yasm supports [[STABS|StabsDebug]] output for the rare systems that still use it.  Typically debuggers are only built with support for one format, so if one doesn't work, try the other.  Note that Windows targets should be using the cv8 debug format instead.
+**A12:** [[dwarf2|Dwarf2Debug]] by far.  Almost all modern Unixy systems use dwarf2 instead of STABS due to significantly better C++ support in DWARF2.  Yasm supports [[STABS|StabsDebug]] output for the rare systems that still use it.  Typically debuggers are only built with support for one format, so if one doesn't work, try the other.  Note that Windows targets should be using the cv8 debug format instead.
 
 ----
 
 **Q13:** YASM support other hardware platform? (For example, Blackfin, Tilera, MMIX ...)
-   * <http://blackfin.uclinux.org/gf/>
-   * <http://www.tilera.com/>
-   * <http://en.wikipedia.org/wiki/MMIX>
+
+- <http://blackfin.uclinux.org/gf/>
+- <http://www.tilera.com/>
+- <http://en.wikipedia.org/wiki/MMIX>
 
 **A13:** As of today, the only other supported instruction set architecture is LC-3b, used in the textbook "Introduction to Computing Systems: From Bits and Gates to C and Beyond".  The infrastructure is there to support other architectures (such as PPC or the ones you mention), but no one has yet implemented them in Yasm.
