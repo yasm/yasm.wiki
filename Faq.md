@@ -32,7 +32,7 @@ However none of these are a clear winner. Maybe it's just *Yasm*, the modular as
 
 **Q4:** Is it compatible with NASM at source level by default?
 
-**A4:** By design and intent, you should be able to use Yasm to assemble ''almost'' any source file you can assemble with NASM. There are some limitations and the occasional bug. If you encounter them, please check the [Issues](http://github.com/yasm/yasm/issues) and report a new one if necessary. Already known issues include: #9 #17 #18 #26 #31.
+**A4:** By design and intent, you should be able to use Yasm to assemble ''almost'' any source file you can assemble with NASM. There are some limitations and the occasional bug. If you encounter them, please check the [Bug Tracker](http://tortall.lighthouseapp.com/projects/78676-yasm) and open a new ticket if necessary.
 
 ----
 
