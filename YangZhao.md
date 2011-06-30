@@ -1,0 +1,1 @@
+YangZhao works for emerson. YangZhao graduated from shanxi university in china. Now, he is researching operate system develepment. The major interests are system development and hardware.
