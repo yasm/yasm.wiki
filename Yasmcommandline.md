@@ -1,0 +1,1 @@
+link/windows/C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\lib/defaultkernel32.lib /entry:start hello.obj
