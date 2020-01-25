@@ -151,5 +151,4 @@ Here's an 8-bit memory move, which sets 1 byte:
 
 ## Key Links
 
-* [AMD64 Open Source Homepage](http://www.amd64.org/)
 * [AMD64 Architecture Tech Docs](https://developer.amd.com/resources/developer-guides-manuals/)
