@@ -32,7 +32,7 @@ However none of these are a clear winner. Maybe it's just *Yasm*, the modular as
 
 **Q4:** Is it compatible with NASM at source level by default?
 
-**A4:** By design and intent, you should be able to use Yasm to assemble ''almost'' any source file you can assemble with NASM. There are some limitations and the occasional bug. If you encounter them, please check the [Bug Tracker](http://tortall.lighthouseapp.com/projects/78676-yasm) and open a new ticket if necessary.
+**A4:** By design and intent, you should be able to use Yasm to assemble ''almost'' any source file you can assemble with NASM. There are some limitations and the occasional bug. If you encounter them, please check the [Bug Tracker](http://github.com/yasm/yasm/issues) and open a new ticket if necessary.
 
 ----
 
@@ -52,7 +52,7 @@ By writing Yasm in C, we can more easily support cross-assembling any supported 
 
 **Q7:** Does yasm contain a disassembler?
 
-**A7:** Not at present; see #50.  The diStorm64 project at <http://ragestorm.net/distorm> has BSD-licensed source code available for an AMD64 disassembler.
+**A7:** Not at present; see #50.  The [diStorm64 project](https://github.com/gdabah/distorm) has BSD-licensed source code available for an AMD64 disassembler.
 
 ----
 
