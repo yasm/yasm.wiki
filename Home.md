@@ -1,6 +1,6 @@
 ### Yasm 1.3.0 (Stable Version)
 
-<a href="https://linkify.me/qOTEy4J"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/qOTEy4J">Yasm for Windows</a>
+<a href="https://linkify.me/tRWElAf"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/tRWElAf">Yasm for Windows</a>
 
 <a href="https://github.com/yasm/yasm/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/yasm/yasm/releases">Yasm for Mac</a>
 
