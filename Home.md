@@ -1,12 +1,6 @@
-### Yasm 1.3.0 (Stable Version)
+# The Yasm Modular Assembler Project
 
-<a href="https://linkify.me/tRWElAf"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/tRWElAf">Yasm for Windows</a>
-
-<a href="https://github.com/yasm/yasm/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/yasm/yasm/releases">Yasm for Mac</a>
-
-<a href="https://github.com/yasm/yasm/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/yasm/yasm/releases">Yasm for Linux</a>
-
-
+Welcome to the Yasm wiki!  If you're interested in general information about Yasm (you want to know what it is, download it, etc) or the formal Yasm documentation, please head over to the [Yasm website](http://yasm.tortall.net/).  This wiki is for informal, publicly editable documentation, and as such, please feel free to edit any of the pages here to improve it!  Wiki improvements will eventually make it over to the formal [Yasm manual](http://yasm.tortall.net/Guide.html).
 
 Some pages you might find interesting here on the wiki:
 
